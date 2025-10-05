@@ -1,0 +1,64 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header,
+footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+}
+section {
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  width: 80%;
+  margin: 15px auto;
+}
+#banner {
+  background-image: url("https://stimg.cardekho.com/images/carexteriorimages/360x240/Maruti/Maruti-Alto-800/1556028710229/047.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  width: 100%;
+  margin: 0px;
+  border-radius: 0px;
+  padding: 0px;
+  text-align: center;
+}
+#banner img {
+  margin-top: 10%;
+  border: 5px solid white;
+  border-radius: 8px;
+}
+h1 {
+  color: white;
+}
+h4 {
+  font-size: 20px;
+}
+.query {
+  font-size: 18px;
+  font-weight: 700;
+}
+textarea {
+  border: 1px solid #c9c6c6;
+  border-radius: 8px;
+  margin: 20px;
+}
+.btn {
+  background-color: red;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: white;
+  font-size: 18px;
+}
+.btn a {
+  color: white;
+  text-decoration: none;
+}
+footer {
+  text-align: center;
+}
